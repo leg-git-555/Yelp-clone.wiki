@@ -18,4 +18,8 @@
 # Create new review form (Feature 2 - create review)
 ![create-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/49697542-b68f-437d-b716-c0045413a666)
 
+# Manage reviews page (Feature 2 - update & delete reviews)
+![create-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/ba30518f-1d03-4134-aeaa-ce50e23c9ee8)
+
+
 
