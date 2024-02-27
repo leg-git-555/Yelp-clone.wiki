@@ -50,7 +50,7 @@ Clicking the link logs the user in as a guest so they can use the site as a stan
     * on this page, users will see a cards of their owned business; at the bottom of each card will be an update and delete button.
         * clicking the delete button will open a modal, prompting the user to confirm (yes) or cancel (no) the deletion; 'yes' deletes the business and closes the modal, 'no' keeps the business and closes the modal
 
-## 1. Reviews
+## 2. Reviews
 ### Create a review
 * Logged-in users who are not the owner of the business can create a review via a "post your review" button on an business's page. (Users are limited to one review per business.)
     * clicking the "post your review button" opens a form in a modal wheree the user can leave a number of stars, a text review, and a photo
