@@ -19,7 +19,8 @@
 ![create-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/49697542-b68f-437d-b716-c0045413a666)
 
 # Manage reviews page (Feature 2 - update & delete reviews)
-![create-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/ba30518f-1d03-4134-aeaa-ce50e23c9ee8)
+![edit-delete-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/25b5597a-dc9f-440b-a221-7261b1b9c516)
+
 
 
 
