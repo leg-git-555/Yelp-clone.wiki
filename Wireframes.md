@@ -7,7 +7,7 @@
 ![Copy of Yelp clone wireframes3 drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/a585faaa-251e-4fb5-a772-47af7e533e01)
 
 # Manage businesses page (Feature 1 - update & delete businesses)
-![manage-businesses drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/09208f9c-2cae-4bf1-a8f3-efa9cb775930)
+![manage-businesses drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/fdeb9309-3161-4586-a00a-db286b1a56a4)
 
 # Create new business form (Feature 1 - create business)
 ![create-business-form drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/e6c2d5d2-24bd-41f7-8f61-d0f39603a486)
