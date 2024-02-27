@@ -10,7 +10,7 @@
 ![manage-businesses drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/fdeb9309-3161-4586-a00a-db286b1a56a4)
 
 # Create new business form (Feature 1 - create business)
-![create-business-form drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/e6c2d5d2-24bd-41f7-8f61-d0f39603a486)
+![create-new-business2 drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/a3fbdf08-8482-4d69-863b-6ec82e35ec3e)
 
 # Business by id page (Feature 2 - view reviews)
 ![view-reviews drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/d95814e3-c345-452f-8a23-804f8a179c56)
