@@ -14,3 +14,8 @@
 
 # Business by id page (Feature 2 - view reviews)
 ![view-reviews drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/d95814e3-c345-452f-8a23-804f8a179c56)
+
+# Create new review form (Feature 2 - create review)
+![create-review drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/49697542-b68f-437d-b716-c0045413a666)
+
+
