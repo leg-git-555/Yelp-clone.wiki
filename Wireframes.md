@@ -2,7 +2,7 @@
 
 ![Yelp clone wireframes](https://github.com/leg-git-555/Yelp-clone/assets/103963029/3c69c1f9-96de-43ab-a60c-c9718d2b257a)
 
-# Homepage (Feature 1 - View businesses)
+# Homepage (Feature 1 - view businesses)
 
 ![Copy of Yelp clone wireframes3 drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/a585faaa-251e-4fb5-a772-47af7e533e01)
 
@@ -11,3 +11,6 @@
 
 # Create new business form (Feature 1 - create business)
 ![create-business-form drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/e6c2d5d2-24bd-41f7-8f61-d0f39603a486)
+
+# Business by id page (Feature 2 - view reviews)
+![view-reviews drawio](https://github.com/leg-git-555/Yelp-clone/assets/103963029/d95814e3-c345-452f-8a23-804f8a179c56)
